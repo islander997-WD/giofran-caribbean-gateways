@@ -26,4 +26,4 @@ python _source/add_photos.py <listing-folder> "<room label>" photo1.jpg photo2.j
 
 Publish: commit and push to `main`. GitHub Pages updates the live site within a few minutes.
 
-Keep these in place: the `google-site-verification` tag (Search Console), and the WCAG 2.2 AA contrast, alt text and keyboard support. Design changes (colors, fonts, layout, animations) go through Carlos.
+Keep these in place: the `google-site-verification` tag (Search Console), and the WCAG 2.2 AA contrast, alt text and keyboard support. Don't change the design (colors, fonts, layout, animations).
