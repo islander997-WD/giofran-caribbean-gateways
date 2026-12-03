@@ -45,6 +45,10 @@ GOOGLE_VERIFICATION = "B5Awfk-sPZU1eAtKXpBUIvtWI8bO7FipD1Yio_icQ-E"
 # score = (reviews * rating + M * overall_average) / (reviews + M)
 PRIOR_REVIEWS = 25
 TOP_COUNT = 6
+# A listing whose Airbnb rating falls below this stops advertising its score: its star rating and
+# category scores are hidden (the review count stays), it is left out of Top rated, and its quotes
+# are not featured on the home page. Ratings are always kept current; they are never held at an old value.
+MIN_SHOWN_RATING = 3.8
 
 AREAS = [
     ("gurabo", {"en": "Gurabo hills", "es": "Lomas de Gurabo"},
@@ -320,6 +324,8 @@ def img(x, photo, asset, cls="", sizes="(max-width: 700px) 100vw, 33vw", eager=F
 
 
 def stars(rating, reviews):
+    if rating < MIN_SHOWN_RATING:
+        return f'<span class="rating">{u("reviews", n=reviews)}</span>'
     return (f'<span class="rating"><span aria-hidden="true">★</span> {rating:.2f}'
             f'<span class="sr-only"> {u("out_of_5")}</span> · {u("reviews", n=reviews)}</span>')
 
@@ -430,13 +436,15 @@ def build_home(listings, avg, reviews):
     asset = "" if LANG == "en" else "../"
     base = ""
     by_slug = {x["slug"]: x for x in listings}
-    top = sorted(listings, key=lambda x: (-round(x["score"], 3), -x["reviews"]))[:TOP_COUNT]
+    top = sorted((x for x in listings if x["rating"] >= MIN_SHOWN_RATING), key=lambda x: (-round(x["score"], 3), -x["reviews"]))[:TOP_COUNT]
     hero_x = by_slug[HOME_HERO[0]]
     hero_p = next(p for p in hero_x["photo_list"] if p["stem"] == HOME_HERO[1])
 
     quotes = []
     for slug, name in HOME_QUOTES:
         x = by_slug[slug]
+        if x["rating"] < MIN_SHOWN_RATING:
+            continue
         q = next(q for q in reviews[x["id"]]["quotes"] if q["name"] == name)
         quotes.append(quote_block(q, x, base))
 
@@ -622,7 +630,7 @@ def build_listing(x, listings, reviews):
 
     cats = "".join(
         f'<div class="cat"><span>{e(t(k))}</span><span class="bar" aria-hidden="true"><i style="width:{float(v) / 5 * 100:.0f}%"></i></span><span>{e(v)}</span></div>'
-        for k, v in x["category_ratings"].items())
+        for k, v in x["category_ratings"].items()) if x["rating"] >= MIN_SHOWN_RATING else ""
     rv = reviews.get(x["id"], {"mentions": [], "quotes": []})
     good = [q for q in rv["quotes"] if q["stars"] >= 4]
     quotes = "".join(quote_block(q) for q in good) or f"<p>{u('no_quotes')}</p>"
@@ -762,7 +770,7 @@ def main():
             with open(os.path.join(out, "stays", x["slug"] + ".html"), "w", encoding="utf-8") as f:
                 f.write(build_listing(x, listings, reviews))
     write_sitemap(listings)
-    top = sorted(listings, key=lambda x: (-round(x["score"], 3), -x["reviews"]))[:TOP_COUNT]
+    top = sorted((x for x in listings if x["rating"] >= MIN_SHOWN_RATING), key=lambda x: (-round(x["score"], 3), -x["reviews"]))[:TOP_COUNT]
     print(f"Built index.html and {len(listings)} stay pages in English and Spanish. Average rating {avg:.3f}.")
     for x in top:
         print(f"  top: {x['title']}  {x['rating']} from {x['reviews']}  -> {x['score']:.3f}")

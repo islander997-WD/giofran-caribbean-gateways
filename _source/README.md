@@ -11,6 +11,7 @@ The pages in this repository (`index.html`, `stays/`, `es/`, `og/`, `sitemap.xml
 | Which quotes show on the home page, main photos, top-rated count | `HOME_QUOTES`, `COVERS`, `TOP_COUNT` in `build_site.py` |
 | Photo order and room labels | `data/photos/<listing-folder>.json` |
 | Site address (after buying a domain) | `SITE_URL` in `build_site.py` |
+| Rating below which a stay stops showing its stars (now 3.8) | `MIN_SHOWN_RATING` in `build_site.py` |
 
 Rebuild from the repository root (Python 3 with Pillow: `pip install pillow`):
 
