@@ -1,0 +1,537 @@
+{
+ "listing_id": "1572131960755360648",
+ "title": "Forest Views Retreat K",
+ "listing_url": "https://www.airbnb.com/rooms/1572131960755360648",
+ "photo_count": 48,
+ "photos": [
+  {
+   "file": "01_full-kitchen.jpg",
+   "room": "Full kitchen",
+   "label": "Full kitchen image 1",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/a9566dbd-d73c-4c8d-acb8-34bbffe34eb8.jpeg",
+   "md5": "b3f037bea0b4fdb90f5292bb1081f969",
+   "identical_in": []
+  },
+  {
+   "file": "02_full-kitchen.jpg",
+   "room": "Full kitchen",
+   "label": "Full kitchen image 2",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/c096bc1c-1eb8-4acc-8feb-8a7d95741512.jpeg",
+   "md5": "19772e3c7d3ddd75381b8dbaa6b55198",
+   "identical_in": []
+  },
+  {
+   "file": "03_full-kitchen.jpg",
+   "room": "Full kitchen",
+   "label": "Full kitchen image 3",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/d4b3efa9-b4e4-4c7b-98f8-fd6193dfb286.jpeg",
+   "md5": "e0dbe3ae8f75807bab2bdf7b2d9f72ad",
+   "identical_in": []
+  },
+  {
+   "file": "04_full-kitchen.jpg",
+   "room": "Full kitchen",
+   "label": "Full kitchen image 4",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/4d332a20-f3f9-4595-b035-ab346071d6b8.jpeg",
+   "md5": "2d506191ed5bb984a5e13e046393e617",
+   "identical_in": []
+  },
+  {
+   "file": "05_dining-area.jpg",
+   "room": "Dining area",
+   "label": "Dining area image 1",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/5fa390fa-7932-43ae-a1db-0e2756b8340d.jpeg",
+   "md5": "071d742040434c0ee59e8fc7e15e5e8b",
+   "identical_in": []
+  },
+  {
+   "file": "06_dining-area.jpg",
+   "room": "Dining area",
+   "label": "Dining area image 2",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/3389ccfb-d740-4bd7-ab71-9787c9556df1.jpeg",
+   "md5": "eeadeea15b78322ad1b180c777db01d0",
+   "identical_in": []
+  },
+  {
+   "file": "07_dining-area.jpg",
+   "room": "Dining area",
+   "label": "Dining area image 3",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/bbc02269-0b8f-4c65-adf8-b2ae31aa2379.jpeg",
+   "md5": "0af7894d31a3a64ce566a53f1239cb4e",
+   "identical_in": []
+  },
+  {
+   "file": "08_bedroom.jpg",
+   "room": "Bedroom",
+   "label": "Bedroom image 1",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/d2ee6ceb-8f6f-4908-aa29-0eaacc1e8b5f.jpeg",
+   "md5": "c852c50d9ce3ac2019cfc85afea8d9c6",
+   "identical_in": []
+  },
+  {
+   "file": "09_bedroom.jpg",
+   "room": "Bedroom",
+   "label": "Bedroom image 2",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/2d98c811-4f66-4167-a237-9e5d46ed1869.jpeg",
+   "md5": "4f4f876fa366c966d57531b0649e7fd1",
+   "identical_in": []
+  },
+  {
+   "file": "10_bedroom.jpg",
+   "room": "Bedroom",
+   "label": "Bedroom image 3",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/35bc4965-3519-499b-82e7-e3d6d226944f.jpeg",
+   "md5": "d3381aae26861830cf4d01caca357aa1",
+   "identical_in": []
+  },
+  {
+   "file": "11_bedroom.jpg",
+   "room": "Bedroom",
+   "label": "Bedroom image 4",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/ca0adc12-d89b-498e-8071-b03fcad1b71d.jpeg",
+   "md5": "a0b18634a77b5bab21d9708dee1e6e51",
+   "identical_in": []
+  },
+  {
+   "file": "12_bedroom.jpg",
+   "room": "Bedroom",
+   "label": "Bedroom image 5",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/7278e074-d26c-4138-b6e0-e5017b7e28dc.jpeg",
+   "md5": "9bd7ade040775a99f07136cff6bcee8d",
+   "identical_in": []
+  },
+  {
+   "file": "13_full-bathroom.jpg",
+   "room": "Full bathroom",
+   "label": "Full bathroom image 1",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/6b43a86d-bf18-4a4f-8d68-dfb5041de4df.jpeg",
+   "md5": "64b4577c93a6176268e8c58d9f09cd66",
+   "identical_in": []
+  },
+  {
+   "file": "14_full-bathroom.jpg",
+   "room": "Full bathroom",
+   "label": "Full bathroom image 2",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/3819962b-5cc5-4d9e-af18-0ebd6da21585.jpeg",
+   "md5": "1ea5cf03fe81c63c738b07ddcdd6582c",
+   "identical_in": []
+  },
+  {
+   "file": "15_full-bathroom.jpg",
+   "room": "Full bathroom",
+   "label": "Full bathroom image 3",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/fb2ccb40-c32d-42c0-9061-c9d16c449a75.jpeg",
+   "md5": "86e586dbc055ece9dd6d2450ad524025",
+   "identical_in": []
+  },
+  {
+   "file": "16_full-bathroom.jpg",
+   "room": "Full bathroom",
+   "label": "Full bathroom image 4",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/ac722734-78b6-4d59-89b0-bac625e19e46.jpeg",
+   "md5": "750dacbb08a72e157cd11083b5c0824d",
+   "identical_in": []
+  },
+  {
+   "file": "17_full-bathroom.jpg",
+   "room": "Full bathroom",
+   "label": "Full bathroom image 5",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/4045fcb8-554d-4f52-94c1-4cf7f67fab89.jpeg",
+   "md5": "05fe855c5759a9738bd9aee1c74287ff",
+   "identical_in": []
+  },
+  {
+   "file": "18_full-bathroom.jpg",
+   "room": "Full bathroom",
+   "label": "Full bathroom image 6",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/b1cef88b-cc50-435e-a6db-4d0ba96f9e59.jpeg",
+   "md5": "2c768e6ecaf4b584127c4d401028a5b6",
+   "identical_in": []
+  },
+  {
+   "file": "19_full-bathroom.jpg",
+   "room": "Full bathroom",
+   "label": "Full bathroom image 7",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/aa55a6c6-8f52-4af8-85a2-041a6154cb7e.jpeg",
+   "md5": "5f4ec3140b85be99c32f78b8cfba5540",
+   "identical_in": []
+  },
+  {
+   "file": "20_full-bathroom.jpg",
+   "room": "Full bathroom",
+   "label": "Full bathroom image 8",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/c1c6eeeb-9a9f-47fc-8637-448b4cb6db39.jpeg",
+   "md5": "daaf4911e396d2e58439402c5c93eb99",
+   "identical_in": []
+  },
+  {
+   "file": "21_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 1",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/f30dfbd4-dc0d-43f0-9600-eb0e3bc9647f.jpeg",
+   "md5": "c0854d23b3119e71f9e9f114753729af",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/03_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/29_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/29_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/28_exterior.jpg",
+    "forest-views-retreat-i_1572121807260889394/30_backyard.jpg",
+    "forest-views-retreat-l_1572139290135031684/25_backyard.jpg"
+   ]
+  },
+  {
+   "file": "22_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 2",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/d93361f7-a58a-43a1-abfa-80ef61814dd4.jpeg",
+   "md5": "92e7fcb5956f9dd27c12430fe5dc16d4",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/44_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/28_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/30_exterior.jpg",
+    "forest-views-retreat-i_1572121807260889394/28_backyard.jpg",
+    "forest-views-retreat-l_1572139290135031684/18_backyard.jpg"
+   ]
+  },
+  {
+   "file": "23_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 3",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/5f5a4bd7-90f4-4c1f-8b3a-152bd78970a5.jpeg",
+   "md5": "4f7023b38534c768bb400d9527ff14ea",
+   "identical_in": []
+  },
+  {
+   "file": "24_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 4",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/b55c5cc9-4460-4e92-bab0-341e936e7649.jpeg",
+   "md5": "97de134156fbc0b519ec2e90b940b723",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/07_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/23_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/19_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/20_exterior.jpg",
+    "forest-views-retreat-i_1572121807260889394/31_backyard.jpg",
+    "forest-views-retreat-l_1572139290135031684/19_backyard.jpg"
+   ]
+  },
+  {
+   "file": "25_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 5",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/a097d592-22d7-44ad-a53c-9a7d2e7854d9.jpeg",
+   "md5": "34190d4c1a3758b5b0ceeb2108588892",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/49_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/27_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/33_exterior.jpg",
+    "forest-views-retreat-i_1572121807260889394/33_backyard.jpg",
+    "forest-views-retreat-l_1572139290135031684/28_backyard.jpg"
+   ]
+  },
+  {
+   "file": "26_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 6",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/5e43ffb6-7bd9-4842-ab0e-2c4d3c489837.jpeg",
+   "md5": "7cbda43b0fe7d9466cc6d6f0dc81f022",
+   "identical_in": [
+    "forest-views-retreat-c_1572094359350632643/24_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/34_exterior.jpg",
+    "forest-views-retreat-l_1572139290135031684/22_backyard.jpg"
+   ]
+  },
+  {
+   "file": "27_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 7",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/1d65fb48-5002-4500-8d30-5e269ce3e0b9.jpeg",
+   "md5": "553d861cb7d2f1f1b0b67358df78337b",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/46_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/26_backyard.jpg",
+    "forest-views-retreat-l_1572139290135031684/24_backyard.jpg"
+   ]
+  },
+  {
+   "file": "28_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 8",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/25a30116-0263-4c24-aa52-3a4b5e5fa615.jpeg",
+   "md5": "5d2c87d351578573a9d5f1636ff0cacc",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/02_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/33_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/16_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/32_exterior.jpg",
+    "forest-views-retreat-l_1572139290135031684/16_backyard.jpg"
+   ]
+  },
+  {
+   "file": "29_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 9",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/f0494aa0-f055-48c9-be55-f5c912a1e07f.jpeg",
+   "md5": "4c3adfdfaeff3f71e7f87761110e459c",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/42_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/34_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/25_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/30_exterior.jpg",
+    "forest-views-retreat-i_1572121807260889394/27_backyard.jpg",
+    "forest-views-retreat-l_1572139290135031684/26_backyard.jpg"
+   ]
+  },
+  {
+   "file": "30_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 10",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/45eb5015-677f-4ec7-912d-5cdc008654d9.jpeg",
+   "md5": "361247eb9bc1a035afd8cbcdc8e8a3ef",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/39_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/30_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/23_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/21_exterior.jpg",
+    "forest-views-retreat-i_1572121807260889394/29_backyard.jpg"
+   ]
+  },
+  {
+   "file": "31_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 11",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/1cae2dc5-db9f-4e53-bb7b-d5c5408f1a0a.jpeg",
+   "md5": "5545af1e72a6d4f5f6f3b5f80a18c117",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/04_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/35_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/17_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/33_exterior.jpg",
+    "forest-views-retreat-i_1572121807260889394/26_backyard.jpg"
+   ]
+  },
+  {
+   "file": "32_backyard.jpg",
+   "room": "Backyard",
+   "label": "Backyard image 12",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/054580c5-0daf-4b11-b378-cc003d75ab36.jpeg",
+   "md5": "d296058c5cd62d65fb91b400cffbf3de",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/37_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/32_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/21_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/34_exterior.jpg",
+    "forest-views-retreat-l_1572139290135031684/27_backyard.jpg"
+   ]
+  },
+  {
+   "file": "33_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 1",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/b621c996-71e0-4878-8897-c03d40031551.jpeg",
+   "md5": "d890ce6dac39d8675580405a2b510d9d",
+   "identical_in": []
+  },
+  {
+   "file": "34_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 2",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/9f5c96d3-4510-4567-a18d-a0215db8a622.jpeg",
+   "md5": "b6c1a1c1b9fc712b1a65ea5599e21cce",
+   "identical_in": []
+  },
+  {
+   "file": "35_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 3",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/6bbff31e-e4fa-4a77-b2a2-08e0c0566dd8.jpeg",
+   "md5": "4e2ae3ccc77d04d8a15bcd24a1c79fe9",
+   "identical_in": []
+  },
+  {
+   "file": "36_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 4",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/0aa9ed2d-de99-4164-b5a7-9fafb4c992e5.jpeg",
+   "md5": "5a206cccd97c3fe97ac0169acc8209c1",
+   "identical_in": []
+  },
+  {
+   "file": "37_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 5",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/7efd436b-6b1b-460b-be39-2e291c995f56.jpeg",
+   "md5": "88efdb62f7db56f096bc8dcb919093db",
+   "identical_in": []
+  },
+  {
+   "file": "38_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 6",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/bcdd7ffa-5379-40e8-a590-3c6b39ca5625.jpeg",
+   "md5": "d55444f99066d68246807ca19cb5a55d",
+   "identical_in": []
+  },
+  {
+   "file": "39_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 7",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/113a63b9-e443-47e0-ba15-7da845e6c042.jpeg",
+   "md5": "b0620193d6f57292afd907526edba05f",
+   "identical_in": []
+  },
+  {
+   "file": "40_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 8",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/599831b1-6a36-4828-afc2-c73baa9289fa.jpeg",
+   "md5": "0dc94725114766157d01bafc2fe8ebfa",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/48_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/38_exterior.jpg",
+    "forest-views-retreat-f_1572109569835611033/32_exterior.jpg",
+    "forest-views-retreat-l_1572139290135031684/33_exterior.jpg"
+   ]
+  },
+  {
+   "file": "41_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 9",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/6a14c9d1-9bbd-4d91-a392-9964a545efaa.jpeg",
+   "md5": "d08f7a84ce396141ed67c6d18e0cdc48",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/41_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/40_exterior.jpg",
+    "forest-views-retreat-f_1572109569835611033/26_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/27_exterior.jpg",
+    "forest-views-retreat-i_1572121807260889394/44_exterior.jpg"
+   ]
+  },
+  {
+   "file": "42_exterior.jpg",
+   "room": "Exterior",
+   "label": "Exterior image 10",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/bba50fdb-8e98-4576-95d4-80d8766c8a16.jpeg",
+   "md5": "7dbdb0c5173c5a8de9bca7b685448b7a",
+   "identical_in": []
+  },
+  {
+   "file": "43_additional-photos.jpg",
+   "room": "Additional photos",
+   "label": "Additional photos image 1",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/38e4d872-2945-4b40-a07d-a13891f0dc00.jpeg",
+   "md5": "1082952166bf07cbd9fa600ee2964bba",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/38_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/31_backyard.jpg",
+    "forest-views-retreat-f_1572109569835611033/22_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/25_exterior.jpg",
+    "forest-views-retreat-i_1572121807260889394/25_backyard.jpg"
+   ]
+  },
+  {
+   "file": "44_additional-photos.jpg",
+   "room": "Additional photos",
+   "label": "Additional photos image 2",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/bd9bdf87-b787-455c-a86c-bb5bbb91f691.jpeg",
+   "md5": "1e41d9c1d8904be52d54a2c5a93c97ca",
+   "identical_in": []
+  },
+  {
+   "file": "45_additional-photos.jpg",
+   "room": "Additional photos",
+   "label": "Additional photos image 3",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/db49f442-861a-4714-acda-0163708d903b.jpeg",
+   "md5": "976e7b5e1fbcac7bdb7b6f61fd7eac2a",
+   "identical_in": []
+  },
+  {
+   "file": "46_additional-photos.jpg",
+   "room": "Additional photos",
+   "label": "Additional photos image 4",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/b89742c8-0344-4780-b988-f946650d3c6a.jpeg",
+   "md5": "ac49e2c281bda7e1a00ad0f3532f015c",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/47_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/48_additional-photos.jpg",
+    "forest-views-retreat-f_1572109569835611033/31_exterior.jpg"
+   ]
+  },
+  {
+   "file": "47_additional-photos.jpg",
+   "room": "Additional photos",
+   "label": "Additional photos image 5",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/615999a6-02e4-4507-a97c-7fc0fe5b132d.jpeg",
+   "md5": "07703cf80793dee4b6b2605553d359c1",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/45_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/49_additional-photos.jpg",
+    "forest-views-retreat-f_1572109569835611033/27_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/23_exterior.jpg"
+   ]
+  },
+  {
+   "file": "48_additional-photos.jpg",
+   "room": "Additional photos",
+   "label": "Additional photos image 6",
+   "caption": null,
+   "source_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1572131960755360648/original/86f3be8b-f680-49c8-963a-293816502bac.jpeg",
+   "md5": "cb74780dd89dc3e039fc239884c5db3d",
+   "identical_in": [
+    "forest-views-retreat-b_1572086820960898924/43_photo.jpg",
+    "forest-views-retreat-c_1572094359350632643/50_additional-photos.jpg",
+    "forest-views-retreat-f_1572109569835611033/28_exterior.jpg",
+    "forest-views-retreat-h_1572116916264482239/35_exterior.jpg",
+    "forest-views-retreat-l_1572139290135031684/48_additional-photos.jpg"
+   ]
+  }
+ ]
+}
